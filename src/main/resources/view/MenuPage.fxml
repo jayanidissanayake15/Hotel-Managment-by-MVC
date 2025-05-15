@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="862.0" prefWidth="1376.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.my_last_only_last.Controller.MenuPageController">
+   <children>
+      <AnchorPane prefHeight="862.0" prefWidth="268.0" style="-fx-background-color: #B6B09F;">
+         <children>
+            <Button layoutX="64.0" layoutY="270.0" mnemonicParsing="false" onAction="#btngoEmployeeonaction" prefHeight="25.0" prefWidth="141.0" text="Employee" />
+            <Button layoutX="64.0" layoutY="330.0" mnemonicParsing="false" onAction="#btngoServiceonaction" prefHeight="25.0" prefWidth="141.0" text="Service" />
+            <Button layoutX="64.0" layoutY="387.0" mnemonicParsing="false" onAction="#btngoInvoicegonaction" prefHeight="25.0" prefWidth="141.0" text="Invoice" />
+            <Button layoutX="64.0" layoutY="441.0" mnemonicParsing="false" onAction="#btngoPaymentgonaction" prefHeight="25.0" prefWidth="141.0" text="Payment" />
+            <Button layoutX="64.0" layoutY="491.0" mnemonicParsing="false" onAction="#btngoFacilitygonaction" prefHeight="25.0" prefWidth="141.0" text="Facility" />
+            <Button layoutX="64.0" layoutY="546.0" mnemonicParsing="false" onAction="#btngoDiscountgonaction" prefHeight="25.0" prefWidth="141.0" text="Discount &amp; Promotion" />
+            <Button layoutX="64.0" layoutY="601.0" mnemonicParsing="false" onAction="#btngoMaintaincegonaction" prefHeight="25.0" prefWidth="141.0" text="Maintaince" />
+            <Button layoutX="64.0" layoutY="147.0" mnemonicParsing="false" onAction="#btngoBookingonaction" prefHeight="25.0" prefWidth="141.0" text="Booking" />
+            <Button layoutX="64.0" layoutY="207.0" mnemonicParsing="false" onAction="#btngoRoomgonaction" prefHeight="25.0" prefWidth="141.0" text="Room" />
+            <Button layoutX="64.0" layoutY="98.0" mnemonicParsing="false" onAction="#btngoVisitoronaction" prefHeight="25.0" prefWidth="141.0" text="Visitor" AnchorPane.rightAnchor="63.0" />
+            <Text layoutX="68.0" layoutY="58.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome" wrappingWidth="132.13671875">
+               <font>
+                  <Font size="25.0" />
+               </font>
+            </Text>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="ancMainContainer" layoutX="278.0" layoutY="7.0" prefHeight="843.0" prefWidth="1089.0">
+         <children>
+            <Button fx:id="btnlogout" layoutX="908.0" layoutY="782.0" mnemonicParsing="false" onAction="#handlelogout" prefHeight="25.0" prefWidth="141.0" text="Logout">
+               <font>
+                  <Font size="20.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

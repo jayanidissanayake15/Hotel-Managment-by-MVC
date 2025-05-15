@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="txtAdvanced" prefHeight="843.0" prefWidth="1089.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.BookingPage">
+   <children>
+      <Label layoutX="321.0" layoutY="50.0" text="Booking Management">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="88.0" layoutY="187.0" text="Booking ID" />
+      <Label layoutX="88.0" layoutY="283.0" text="Booking Status" />
+      <Label layoutX="392.0" layoutY="187.0" text="Room Number" />
+      <Label layoutX="383.0" layoutY="275.0" text="Checkout Date" />
+      <Label layoutX="86.0" layoutY="235.0" text="Booking Date" />
+      <Label layoutX="387.0" layoutY="235.0" text="Checkin Date" />
+      <Label layoutX="680.0" layoutY="187.0" text="Visitor ID" />
+      <Label layoutX="649.0" layoutY="235.0" prefHeight="17.0" prefWidth="111.0" text="Advanced Payment" />
+      <Button fx:id="btnReset" layoutX="228.0" layoutY="357.0" mnemonicParsing="false" onAction="#resetBooking" text="Reset" />
+      <Button fx:id="btnUpdate" layoutX="307.0" layoutY="357.0" mnemonicParsing="false" onAction="#updateBooking" text="Update" />
+      <Button fx:id="btnDelete" layoutX="396.0" layoutY="357.0" mnemonicParsing="false" onAction="#deleteBooking" text="Delete" />
+      <Button fx:id="btnsave" layoutX="519.0" layoutY="357.0" mnemonicParsing="false" onAction="#saveBooking" text="Save" />
+      <Button fx:id="btnSearch" layoutX="370.0" layoutY="133.0" mnemonicParsing="false" onAction="#searchBooking" prefHeight="25.0" prefWidth="70.0" text="Search" />
+      <TableView fx:id="tblBooking" fixedCellSize="17.0" layoutX="4.0" layoutY="408.0" prefHeight="303.0" prefWidth="1068.0">
+        <columns>
+          <TableColumn prefWidth="113.0" text="Bookind ID" />
+          <TableColumn prefWidth="126.0" text="Booking Date" />
+            <TableColumn prefWidth="173.0" text="Booking Status" />
+            <TableColumn prefWidth="96.0" text="Room Number" />
+            <TableColumn prefWidth="198.0" text="Checking Date" />
+            <TableColumn prefWidth="89.0" text="Checkout Date" />
+            <TableColumn prefWidth="148.0" text="Visitor ID" />
+            <TableColumn prefWidth="75.0" text="Advanced" />
+            <TableColumn prefWidth="87.0" text="Full Payment" />
+        </columns>
+      </TableView>
+      <TextField fx:id="txtBookStatus" layoutX="180.0" layoutY="279.0" />
+      <TextField fx:id="txtBookDate" layoutX="180.0" layoutY="231.0" />
+      <TextField fx:id="txtBookId" layoutX="180.0" layoutY="183.0" />
+      <TextField fx:id="txtRoomNo" layoutX="489.0" layoutY="192.0" />
+      <TextField fx:id="txtCheckinDate" layoutX="489.0" layoutY="231.0" />
+      <TextField fx:id="txtCheckOutDate" layoutX="489.0" layoutY="271.0" />
+      <TextField fx:id="txtVisitorId" layoutX="783.0" layoutY="183.0" />
+      <TextField layoutX="783.0" layoutY="231.0" />
+      <TextField fx:id="txtBookingSearch" layoutX="180.0" layoutY="133.0" />
+      <Label layoutX="88.0" layoutY="137.0" text="Search" />
+      <Label layoutX="680.0" layoutY="283.0" prefHeight="17.0" prefWidth="77.0" text="Full Payment" />
+      <TextField fx:id="txtFull" layoutX="783.0" layoutY="279.0" />
+   </children>
+</AnchorPane>
