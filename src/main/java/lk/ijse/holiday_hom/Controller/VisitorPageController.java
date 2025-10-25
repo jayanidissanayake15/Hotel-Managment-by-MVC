@@ -1,12 +1,12 @@
-package lk.ijse.my_last_only_last.Controller;
+package lk.ijse.holiday_hom.Controller;
 
 import javafx.beans.property.SimpleStringProperty;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
-import lk.ijse.my_last_only_last.Dto.VisitorPageDto;
-import lk.ijse.my_last_only_last.Model.VisitorModel;
+import lk.ijse.holiday_hom.Dto.VisitorPageDto;
+import lk.ijse.holiday_hom.Model.VisitorModel;
 
 import java.sql.SQLException;
 import java.util.List;

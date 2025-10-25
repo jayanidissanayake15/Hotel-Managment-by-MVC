@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="900.0" prefWidth="1300.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.my_last_only_last.Controller.EmployeeSalaryController">
+
+    <children>
+        <VBox layoutX="10.0" layoutY="10.0" prefHeight="880.0" prefWidth="1280.0" spacing="15.0">
+            <!-- Top Input Section -->
+            <HBox alignment="CENTER_LEFT" prefHeight="40.0" prefWidth="1260.0" spacing="15.0" style="-fx-background-color: #f5f5f5; -fx-padding: 10;">
+                <Label text="Employee ID:" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="txtEmployeeId" promptText="E001" prefWidth="100.0"/>
+
+                <Label text="Basic Salary:" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="txtBasicSalary" promptText="50000" prefWidth="100.0"/>
+
+                <Label text="Allowances:" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="txtAllowances" promptText="10000" prefWidth="100.0"/>
+
+                <Label text="Deductions:" style="-fx-font-weight: bold;"/>
+                <TextField fx:id="txtDeductions" promptText="2000" prefWidth="100.0"/>
+
+                <Label fx:id="lblNetSalary" text="Net Salary: 0.00" style="-fx-font-weight: bold; -fx-font-size: 14; -fx-text-fill: #2ecc71;"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button fx:id="btnSave" text="Save" style="-fx-background-color: #27ae60; -fx-text-fill: white;"/>
+                <Button fx:id="btnUpdate" text="Update" style="-fx-background-color: #f39c12; -fx-text-fill: white;"/>
+                <Button fx:id="btnDelete" text="Delete" style="-fx-background-color: #e74c3c; -fx-text-fill: white;"/>
+                <Button fx:id="btnClear" text="Clear" style="-fx-background-color: #95a5a6; -fx-text-fill: white;"/>
+                <Button fx:id="btnExport" text="Export" style="-fx-background-color: #3498db; -fx-text-fill: white;"/>
+            </HBox>
+
+            <!-- Search Section -->
+            <HBox alignment="CENTER_LEFT" prefHeight="40.0" prefWidth="1260.0" spacing="10.0">
+                <TextField fx:id="txtSearch" promptText="Search by Employee ID or Name" prefWidth="300.0"/>
+                <Button fx:id="btnSearch" text="Search" style="-fx-background-color: #3498db; -fx-text-fill: white;"/>
+            </HBox>
+
+            <!-- Table View Section -->
+            <TableView fx:id="tblSalary" prefHeight="300.0" prefWidth="1260.0">
+                <columns>
+                    <TableColumn fx:id="colSalaryId" prefWidth="120" text="Salary ID">
+                        <style>
+                            <Font name="System Bold" size="12.0" />
+                        </style>
+                    </TableColumn>
+                    <TableColumn fx:id="colEmployeeId" prefWidth="120" text="Employee ID"/>
+                    <TableColumn fx:id="colEmployeeName" prefWidth="150" text="Employee Name"/>
+                    <TableColumn fx:id="colBasicSalary" prefWidth="120" text="Basic Salary"/>
+                    <TableColumn fx:id="colAllowances" prefWidth="120" text="Allowances"/>
+                    <TableColumn fx:id="colDeductions" prefWidth="120" text="Deductions"/>
+                    <TableColumn fx:id="colNetSalary" prefWidth="120" text="Net Salary"/>
+                    <TableColumn fx:id="colSalaryPaymentDate" prefWidth="180" text="Payment Date"/>
+                </columns>
+            </TableView>
+
+            <!-- Bar Chart Section -->
+            <BarChart fx:id="barChart" prefHeight="300.0" prefWidth="1260.0" title="Employee Salary Comparison" legendVisible="true">
+                <xAxis>
+                    <CategoryAxis label="Employee ID" />
+                </xAxis>
+                <yAxis>
+                    <NumberAxis label="Amount (LKR)" />
+                </yAxis>
+            </BarChart>
+        </VBox>
+    </children>
+</AnchorPane>

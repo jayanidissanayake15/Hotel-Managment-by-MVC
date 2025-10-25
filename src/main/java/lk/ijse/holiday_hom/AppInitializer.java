@@ -1,4 +1,4 @@
-package lk.ijse.my_last_only_last;
+package lk.ijse.holiday_hom;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;

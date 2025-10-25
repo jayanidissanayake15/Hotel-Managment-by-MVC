@@ -1,4 +1,4 @@
-package lk.ijse.my_last_only_last.Dto;
+package lk.ijse.holiday_hom.Dto;
 
 import java.time.LocalDateTime;
 

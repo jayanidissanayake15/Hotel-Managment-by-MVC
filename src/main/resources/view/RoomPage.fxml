@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="mainAnchorPane" prefHeight="843.0" prefWidth="1089.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.holiday_hom.Controller.RoomPageController">
+   <children>
+      <Label layoutX="441.0" layoutY="30.0" prefHeight="35.0" prefWidth="282.0" text="Room Details Page">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <AnchorPane fx:id="ancR001" layoutX="23.0" layoutY="113.0" prefHeight="353.0" prefWidth="355.0" style="-fx-background-color: #4ED7F1;">
+         <children>
+            <Button layoutX="274.0" layoutY="311.0" mnemonicParsing="false" onAction="#btnR001" text="R001" />
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="ancR002" layoutX="409.0" layoutY="113.0" prefHeight="353.0" prefWidth="336.0" style="-fx-background-color: #B2C6D5;">
+         <children>
+            <Button layoutX="274.0" layoutY="307.0" mnemonicParsing="false" onAction="#btnR002" text="R002" />
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="ancR003" layoutX="761.0" layoutY="113.0" prefHeight="353.0" prefWidth="313.0" style="-fx-background-color: #FBDB93;">
+         <children>
+            <Button layoutX="261.0" layoutY="309.0" mnemonicParsing="false" onAction="#btnR003" text="R003" />
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="ancR004" layoutX="86.0" layoutY="486.0" prefHeight="245.0" prefWidth="355.0" style="-fx-background-color: #FBDB93;">
+         <children>
+            <Button layoutX="292.0" layoutY="199.0" mnemonicParsing="false" onAction="#btnR004" text="R004" />
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="ancR005" layoutX="468.0" layoutY="475.0" prefHeight="256.0" prefWidth="355.0" style="-fx-background-color: #4ED7F1;">
+         <children>
+            <Button layoutX="294.0" layoutY="215.0" mnemonicParsing="false" onAction="#btnR005" text="R005" />
+         </children>
+      </AnchorPane>
+      <Button layoutX="23.0" layoutY="781.0" mnemonicParsing="false" onAction="#btnRoomBack" text="Back" />
+      <Button layoutX="100.0" layoutY="781.0" mnemonicParsing="false" onAction="#btnAllRooms" text="All Rooms" />
+   </children>
+</AnchorPane>

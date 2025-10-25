@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="843.0" prefWidth="1089.0" style="-fx-background-color: #f5f5f5;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.holiday_hom.Controller.InvoiceController">
+
+    <VBox alignment="TOP_CENTER" layoutX="14.0" layoutY="14.0" spacing="20" AnchorPane.leftAnchor="14.0" AnchorPane.rightAnchor="26.0" AnchorPane.topAnchor="14.0">
+        <!-- Title -->
+        <Label style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #333;" text="Invoice Management">
+            <padding>
+                <Insets bottom="20" />
+            </padding>
+        </Label>
+
+        <!-- Form Grid -->
+        <GridPane alignment="CENTER" hgap="15" vgap="15">
+            <padding>
+                <Insets bottom="20" left="20" right="20" />
+            </padding>
+
+            <!-- Row 1: Invoice Number -->
+            <Label text="Invoice Number (PK):" GridPane.columnIndex="2" />
+            <TextField fx:id="txtInvoiceNumber" promptText="Enter Invoice No" GridPane.columnIndex="3" />
+
+            <!-- Row 2: Booking ID -->
+            <Label text="Booking ID (FK):" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+            <ComboBox fx:id="cmbBookingId" promptText="Select Booking ID" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+
+            <!-- Row 3: Visitor ID -->
+            <Label text="Visitor ID (FK):" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+            <ComboBox fx:id="cmbVisitorId" promptText="Select Visitor ID" GridPane.columnIndex="3" GridPane.rowIndex="2" />
+
+            <!-- Row 4: Service ID -->
+            <Label text="Service ID (FK):" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+            <ComboBox fx:id="cmbServiceId" promptText="Select Service ID" GridPane.columnIndex="3" GridPane.rowIndex="3" />
+
+            <!-- Row 5: Issue Date -->
+            <Label text="Issue Date:" GridPane.columnIndex="2" GridPane.rowIndex="4" />
+            <DatePicker fx:id="dtIssueDate" GridPane.columnIndex="3" GridPane.rowIndex="4" />
+
+            <!-- Row 6: Due Date -->
+            <Label text="Due Date:" GridPane.columnIndex="2" GridPane.rowIndex="5" />
+            <DatePicker fx:id="dtDueDate" GridPane.columnIndex="3" GridPane.rowIndex="5" />
+
+            <!-- Row 7: Payment Status -->
+            <Label text="Payment Status:" GridPane.columnIndex="2" GridPane.rowIndex="6" />
+            <ComboBox fx:id="cmbPaymentStatus" GridPane.columnIndex="3" GridPane.rowIndex="6">
+                <items>
+                    <FXCollections fx:factory="observableArrayList">
+                        <String value="Pending" />
+                        <String value="Paid" />
+                        <String value="Overdue" />
+                        <String value="Cancelled" />
+                    </FXCollections>
+                </items>
+            </ComboBox>
+
+            <!-- Row 8: Total Amount -->
+            <Label text="Total Amount:" GridPane.columnIndex="2" GridPane.rowIndex="7" />
+            <TextField fx:id="txtTotalAmount" promptText="Enter Amount (LKR)" GridPane.columnIndex="3" GridPane.rowIndex="7" />
+
+            <!-- Buttons Row -->
+            <HBox alignment="CENTER" spacing="15" GridPane.columnIndex="2" GridPane.columnSpan="2" GridPane.rowIndex="8">
+                <Button fx:id="btnSave" style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold;" text="Save" />
+                <Button fx:id="btnUpdate" style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight: bold;" text="Update" />
+                <Button fx:id="btnDelete" style="-fx-background-color: #f44336; -fx-text-fill: white; -fx-font-weight: bold;" text="Delete" />
+                <Button fx:id="btnClear" style="-fx-background-color: #FF9800; -fx-text-fill: white; -fx-font-weight: bold;" text="Clear" />
+            </HBox>
+         <columnConstraints>
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+            <ColumnConstraints />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+        </GridPane>
+
+        <!-- Table View -->
+        <TableView fx:id="tblInvoices" prefHeight="300" prefWidth="900" style="-fx-font-size: 14px;">
+            <columns>
+                <TableColumn fx:id="colInvoiceNo" prefWidth="100" text="Invoice No" />
+                <TableColumn fx:id="colBookingId" prefWidth="100" text="Booking ID" />
+                <TableColumn fx:id="colVisitorId" prefWidth="100" text="Visitor ID" />
+                <TableColumn fx:id="colServiceId" prefWidth="100" text="Service ID" />
+                <TableColumn fx:id="colIssueDate" prefWidth="120" text="Issue Date" />
+                <TableColumn fx:id="colDueDate" prefWidth="120" text="Due Date" />
+                <TableColumn fx:id="colPaymentStatus" prefWidth="120" text="Payment Status" />
+                <TableColumn fx:id="colTotalAmount" prefWidth="120" text="Total Amount" />
+            </columns>
+        </TableView>
+    </VBox>
+</AnchorPane>

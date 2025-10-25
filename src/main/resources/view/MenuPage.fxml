@@ -1,38 +1,154 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.Insets?>
 <?import javafx.scene.control.Button?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-<AnchorPane prefHeight="862.0" prefWidth="1376.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.my_last_only_last.Controller.MenuPageController">
+<AnchorPane prefHeight="837.0" prefWidth="1553.0" style="-fx-background-color: linear-gradient(to bottom right, #0a1a2f, #1a3a5f);" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.holiday_hom.Controller.MenuPageController">
    <children>
-      <AnchorPane prefHeight="862.0" prefWidth="268.0" style="-fx-background-color: #B6B09F;">
+      <!-- Decorative background elements -->
+      <Circle centerX="150.0" centerY="150.0" fill="radial-gradient(center 50% 50%, radius 50%, #3a6ab480, #3a6ab400)" radius="120.0" />
+      <Circle centerX="1600.0" centerY="700.0" fill="radial-gradient(center 50% 50%, radius 50%, #6495ed80, #6495ed00)" radius="180.0" />
+
+      <!-- Left Navigation Panel with glass effect -->
+      <AnchorPane prefHeight="862.0" prefWidth="300.0" style="-fx-background-color: rgba(10, 26, 47, 0.7); -fx-background-radius: 0 20 20 0; -fx-border-color: rgba(100, 149, 237, 0.3); -fx-border-width: 0 1 0 0; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 20, 0.2, 0, 0);">
          <children>
-            <Button layoutX="64.0" layoutY="270.0" mnemonicParsing="false" onAction="#btngoEmployeeonaction" prefHeight="25.0" prefWidth="141.0" text="Employee" />
-            <Button layoutX="64.0" layoutY="330.0" mnemonicParsing="false" onAction="#btngoServiceonaction" prefHeight="25.0" prefWidth="141.0" text="Service" />
-            <Button layoutX="64.0" layoutY="387.0" mnemonicParsing="false" onAction="#btngoInvoicegonaction" prefHeight="25.0" prefWidth="141.0" text="Invoice" />
-            <Button layoutX="64.0" layoutY="441.0" mnemonicParsing="false" onAction="#btngoPaymentgonaction" prefHeight="25.0" prefWidth="141.0" text="Payment" />
-            <Button layoutX="64.0" layoutY="491.0" mnemonicParsing="false" onAction="#btngoFacilitygonaction" prefHeight="25.0" prefWidth="141.0" text="Facility" />
-            <Button layoutX="64.0" layoutY="546.0" mnemonicParsing="false" onAction="#btngoDiscountgonaction" prefHeight="25.0" prefWidth="141.0" text="Discount &amp; Promotion" />
-            <Button layoutX="64.0" layoutY="601.0" mnemonicParsing="false" onAction="#btngoMaintaincegonaction" prefHeight="25.0" prefWidth="141.0" text="Maintaince" />
-            <Button layoutX="64.0" layoutY="147.0" mnemonicParsing="false" onAction="#btngoBookingonaction" prefHeight="25.0" prefWidth="141.0" text="Booking" />
-            <Button layoutX="64.0" layoutY="207.0" mnemonicParsing="false" onAction="#btngoRoomgonaction" prefHeight="25.0" prefWidth="141.0" text="Room" />
-            <Button layoutX="64.0" layoutY="98.0" mnemonicParsing="false" onAction="#btngoVisitoronaction" prefHeight="25.0" prefWidth="141.0" text="Visitor" AnchorPane.rightAnchor="63.0" />
-            <Text layoutX="68.0" layoutY="58.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome" wrappingWidth="132.13671875">
+            <VBox alignment="TOP_CENTER" spacing="15" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="40.0">
+               <children>
+                  <Text fill="#e6f2ff" strokeType="OUTSIDE" strokeWidth="0.0" text="Dashboard" wrappingWidth="134.94140625">
+                     <font>
+                        <Font name="Montserrat Bold" size="28.0" />
+                     </font>
+                     <effect>
+                        <DropShadow color="#6495ed80" radius="3" spread="0.3" />
+                     </effect>
+                  </Text>
+
+                  <!-- Navigation Buttons with consistent styling -->
+                  <Button fx:id="btnVisitor" maxWidth="Infinity" minHeight="50" mnemonicParsing="false" onAction="#btngoVisitoronaction" style="-fx-background-color: linear-gradient(to right, #3a6ab4, #6495ed); -fx-text-fill: white; -fx-background-radius: 8; -fx-cursor: hand;" text="VISITOR">
+                     <font>
+                        <Font name="Montserrat Bold" size="16.0" />
+                     </font>
+                     <effect>
+                        <DropShadow color="#00000050" radius="5" spread="0.2" />
+                     </effect>
+                  </Button>
+
+                  <Button fx:id="btnBooking" maxWidth="Infinity" minHeight="50" mnemonicParsing="false" onAction="#btngoBookingonaction" style="-fx-background-color: linear-gradient(to right, #3a6ab4, #6495ed); -fx-text-fill: white; -fx-background-radius: 8; -fx-cursor: hand;" text="BOOKING">
+                     <font>
+                        <Font name="Montserrat Bold" size="16.0" />
+                     </font>
+                     <effect>
+                        <DropShadow color="#00000050" radius="5" spread="0.2" />
+                     </effect>
+                  </Button>
+
+                  <Button fx:id="btnRoom" maxWidth="Infinity" minHeight="50" mnemonicParsing="false" onAction="#btngoRoomgonaction" style="-fx-background-color: linear-gradient(to right, #3a6ab4, #6495ed); -fx-text-fill: white; -fx-background-radius: 8; -fx-cursor: hand;" text="ROOM">
+                     <font>
+                        <Font name="Montserrat Bold" size="16.0" />
+                     </font>
+                     <effect>
+                        <DropShadow color="#00000050" radius="5" spread="0.2" />
+                     </effect>
+                  </Button>
+
+                  <Button fx:id="btnEmployee" maxWidth="Infinity" minHeight="50" mnemonicParsing="false" onAction="#btngoEmployeeonaction" style="-fx-background-color: linear-gradient(to right, #3a6ab4, #6495ed); -fx-text-fill: white; -fx-background-radius: 8; -fx-cursor: hand;" text="EMPLOYEE">
+                     <font>
+                        <Font name="Montserrat Bold" size="16.0" />
+                     </font>
+                     <effect>
+                        <DropShadow color="#00000050" radius="5" spread="0.2" />
+                     </effect>
+                  </Button>
+
+                  <Button fx:id="btnService" maxWidth="Infinity" minHeight="50" mnemonicParsing="false" onAction="#btngoServiceonaction" style="-fx-background-color: linear-gradient(to right, #3a6ab4, #6495ed); -fx-text-fill: white; -fx-background-radius: 8; -fx-cursor: hand;" text="SERVICE">
+                     <font>
+                        <Font name="Montserrat Bold" size="16.0" />
+                     </font>
+                     <effect>
+                        <DropShadow color="#00000050" radius="5" spread="0.2" />
+                     </effect>
+                  </Button>
+
+                  <Button fx:id="btnInvoice" maxWidth="Infinity" minHeight="50" mnemonicParsing="false" onAction="#btngoInvoicegonaction" style="-fx-background-color: linear-gradient(to right, #3a6ab4, #6495ed); -fx-text-fill: white; -fx-background-radius: 8; -fx-cursor: hand;" text="INVOICE">
+                     <font>
+                        <Font name="Montserrat Bold" size="16.0" />
+                     </font>
+                     <effect>
+                        <DropShadow color="#00000050" radius="5" spread="0.2" />
+                     </effect>
+                  </Button>
+
+                  <Button fx:id="btnPayment" maxWidth="Infinity" minHeight="50" mnemonicParsing="false" onAction="#btngoPaymentgonaction" style="-fx-background-color: linear-gradient(to right, #3a6ab4, #6495ed); -fx-text-fill: white; -fx-background-radius: 8; -fx-cursor: hand;" text="PAYMENT">
+                     <font>
+                        <Font name="Montserrat Bold" size="16.0" />
+                     </font>
+                     <effect>
+                        <DropShadow color="#00000050" radius="5" spread="0.2" />
+                     </effect>
+                  </Button>
+      
+                  <Button fx:id="btnMaintenance" maxWidth="Infinity" minHeight="50" mnemonicParsing="false" onAction="#btngoMaintaincegonaction" style="-fx-background-color: linear-gradient(to right, #3a6ab4, #6495ed); -fx-text-fill: white; -fx-background-radius: 8; -fx-cursor: hand;" text="MAINTENANCE">
+                     <font>
+                        <Font name="Montserrat Bold" size="16.0" />
+                     </font>
+                     <effect>
+                        <DropShadow color="#00000050" radius="5" spread="0.2" />
+                     </effect>
+                  </Button>
+
+                  <Button fx:id="btnDiscount" maxWidth="Infinity" minHeight="45.0" mnemonicParsing="false" onAction="#btngoDiscountgonaction" prefHeight="45.0" prefWidth="259.0" style="-fx-background-color: linear-gradient(to right, #3a6ab4, #6495ed); -fx-text-fill: white; -fx-background-radius: 8; -fx-cursor: hand;" text="DISCOUNT PROMO">
+                     <font>
+                        <Font name="Montserrat Bold" size="16.0" />
+                     </font>
+                     <effect>
+                        <DropShadow color="#00000050" radius="5" spread="0.2" />
+                     </effect>
+                  </Button>
+               </children>
+            </VBox>
+            <Button fx:id="btnlogout" layoutX="68.0" layoutY="795.0" minHeight="40" minWidth="120" mnemonicParsing="false" onAction="#handlelogout" style="-fx-background-color: linear-gradient(to right, #e74c3c, #c0392b); -fx-text-fill: white; -fx-background-radius: 5; -fx-cursor: hand;" text="LOGOUT">
                <font>
-                  <Font size="25.0" />
+                  <Font name="Montserrat Bold" size="14.0" />
                </font>
-            </Text>
+               <effect>
+                  <DropShadow color="#00000060" radius="5" spread="0.2" />
+               </effect>
+            </Button>
          </children>
       </AnchorPane>
-      <AnchorPane fx:id="ancMainContainer" layoutX="278.0" layoutY="7.0" prefHeight="843.0" prefWidth="1089.0">
+
+      <!-- Main Content Area with glass effect -->
+      <AnchorPane fx:id="ancMainContainer" layoutX="299.0" prefHeight="880.0" prefWidth="1480.0" style="-fx-background-color: rgba(236, 240, 241, 0.85); -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.5, 0, 0);">
          <children>
-            <Button fx:id="btnlogout" layoutX="908.0" layoutY="782.0" mnemonicParsing="false" onAction="#handlelogout" prefHeight="25.0" prefWidth="141.0" text="Logout">
-               <font>
-                  <Font size="20.0" />
-               </font>
-            </Button>
+            <!-- Modern Header with glass effect -->
+            <HBox alignment="CENTER_RIGHT" prefHeight="70.0" prefWidth="1481.0" style="-fx-background-color: rgba(10, 26, 47, 0.7); -fx-border-color: rgba(100, 149, 237, 0.3); -fx-border-width: 0 0 1 0; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0.5, 0, 2);">
+               <padding>
+                  <Insets right="30.0" />
+               </padding>
+            </HBox>
+            <ImageView fitHeight="413.0" fitWidth="350.0" layoutX="391.0" layoutY="80.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/WhatsApp%20Image%202025-03-07%20at%2012.39.46.jpeg" />
+               </image></ImageView>
+            <ImageView fitHeight="559.0" fitWidth="456.0" layoutX="42.0" layoutY="200.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../image/WhatsApp%20Image%202025-02-27%20at%2010.56.20.jpeg" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="547.0" fitWidth="479.0" layoutX="799.0" layoutY="142.0">
+               <image>
+                  <Image url="@../image/PIC1.JPG" />
+               </image>
+            </ImageView>
          </children>
       </AnchorPane>
    </children>

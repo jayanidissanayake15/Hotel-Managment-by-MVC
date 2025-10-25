@@ -1,7 +1,7 @@
-package lk.ijse.my_last_only_last.Model;
+package lk.ijse.holiday_hom.Model;
 
-import lk.ijse.my_last_only_last.Db.DbConnection;
-import lk.ijse.my_last_only_last.Dto.VisitorPageDto;
+import lk.ijse.holiday_hom.Db.DbConnection;
+import lk.ijse.holiday_hom.Dto.VisitorPageDto;
 
 import java.sql.*;
 import java.util.ArrayList;

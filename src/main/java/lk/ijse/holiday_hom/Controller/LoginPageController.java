@@ -1,4 +1,4 @@
-package lk.ijse.my_last_only_last.Controller;
+package lk.ijse.holiday_hom.Controller;
 
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
@@ -10,7 +10,7 @@ import javafx.scene.control.Label;
 import javafx.scene.control.PasswordField;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage;
-import lk.ijse.my_last_only_last.Db.DbConnection;
+import lk.ijse.holiday_hom.Db.DbConnection;
 
 import java.io.IOException;
 import java.sql.Connection;
